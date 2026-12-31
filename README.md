@@ -10,3 +10,5 @@ https://www.figma.com/design/uEhkQb9ml7ogUMPuOZjUcX/Untitled?node-id=22-32&t=JVs
 ## بعدها نعمل كود 
 https://youtu.be/6g4_UXb0dBo
 
+## for tray
+https://roaa-yukirin.github.io/project1-quize-/home.html
